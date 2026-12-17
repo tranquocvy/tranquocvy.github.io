@@ -94,17 +94,18 @@ workers, Redis caching and CI/CD. Case studies with links to my merged PRs:
 \end{itemize}
 
 \vspace{3pt}
-\entry{\href{https://tranquocvy.github.io/projects/retrobit/}{Retrobit -- Retro Board Game Platform}}{Jan 2026}%
-{Backend owner, team of 4 \textbullet{} Express, PostgreSQL, Knex, JWT, React, Vite}
+\entry{\href{https://tranquocvy.github.io/projects/novacinema/}{NovaCinema -- Cinema Ticket Booking System}}{Nov 2025 -- Jan 2026}%
+{Full-stack developer, team of 4 \textbullet{} 9 merged PRs, 31\% of commits}
 \begin{itemize}
-  \item \textbf{API foundation:} Designed and built the Express/PostgreSQL REST API for users, games and
-        resumable game sessions, with Knex migrations and seed data.
-  \item \textbf{Auth \& security:} Implemented JWT authentication, role-based authorization middleware and email
-        OTP verification over SMTP.
-  \item \textbf{Rating system:} Wrote the ELO engine: dynamic K-factor, fixed bot ratings for player-vs-AI modes,
-        and score-to-result mapping for single-player games; plus the achievements service.
-  \item \textbf{Delivery:} Shipped the Match-3 and Memory games on the React frontend and deployed both tiers;
-        opened 23 PRs, the most on the team.
+  \item \textbf{Authentication \& authorization} -- Implemented password resets with one-time codes sent by email
+        and restricted the NestJS endpoint for changing user roles to super admins.
+  \item \textbf{QR payments} -- Built a checkout page that checked payment status every 3 seconds. Added an
+        endpoint to cancel pending payments and a retry option for expired payments.
+  \item \textbf{AI chatbot} -- Developed a NestJS service that retrieved ticket prices and movie listings from MongoDB
+        and routed unmatched questions to Gemini.
+  \item \textbf{Admin tools} -- Created a React seat map editor and a form that let cinema managers schedule screenings
+        across multiple dates and time slots in a single request.
+  \item \textbf{Stack} -- TypeScript, NestJS, MongoDB, Mongoose, React, Gemini API
 \end{itemize}
 
 \end{document}
